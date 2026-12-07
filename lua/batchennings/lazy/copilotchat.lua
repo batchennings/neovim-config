@@ -23,6 +23,12 @@ return {
 
             separator = '━━',
             auto_fold = true, -- Automatically folds non-assistant messages
+
+            mappings = {
+                complete = {
+                    insert = '<C-n>', -- frees <Tab> for Copilot suggestions
+                },
+            },
         },
     },
 }

@@ -7,6 +7,11 @@ return {
         -- string makes it use the copy bundled with the plugin instead,
         -- which avoids a network/npm cache round-trip on every start.
         vim.g.copilot_npx_command = ""
+
+        -- Enable suggestions in the CopilotChat buffer.
+        vim.g.copilot_filetypes = {
+            ["copilot-chat"] = true,
+        }
     end,
 }
 
