@@ -1,33 +1,11 @@
-
 return {
     "github/copilot.vim",
-    dependencies = {}
-    -- config = function()
-    --     require("copilot").setup({
-    --         adapters = {
-    --             http = {
-    --                 ollama = function()
-    --                     return require("codecompanion.adapters").extend("ollama", {
-    --                         schema = {
-    --                             model = {
-    --                                 default = "llama3.2"
-    --                             }
-    --                         },
-    --                     })
-    --                 end,
-    --             },
-    --         },
-    --         strategies = {
-    --             chat = {
-    --                 adapter = "ollama",
-    --             },
-    --             inline = {
-    --                 adapter = "ollama",
-    --             },
-    --             cmd = {
-    --                 adapter = "ollama",
-    --             }
-    --         }
-    --     })
-    -- end
+    dependencies = {},
+    init = function()
+        -- copilot.vim defaults to launching the language server through
+        -- `npx @github/copilot-language-server`. Setting this to an empty
+        -- string makes it use the copy bundled with the plugin instead,
+        -- which avoids a network/npm cache round-trip on every start.
+        vim.g.copilot_npx_command = ""
+    end,
 }

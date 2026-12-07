@@ -22,7 +22,7 @@ return {
         workspaces = {
             {
                 name = "notes",
-                path = "~/SynologyDrive/notes",
+                path = "~/Library/CloudStorage/OneDrive-MediaKind/Mediakind",
             },
         },
 

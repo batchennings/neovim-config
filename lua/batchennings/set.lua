@@ -33,3 +33,5 @@ vim.opt.colorcolumn = "80"
 vim.opt.wrap = true
 vim.opt.clipboard = "unnamedplus"
 
+vim.opt.linebreak = true
+
