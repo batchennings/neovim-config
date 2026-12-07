@@ -9,3 +9,4 @@ return {
         vim.g.copilot_npx_command = ""
     end,
 }
+
